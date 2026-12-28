@@ -67,4 +67,11 @@ internal object ModuleState {
 
     /** 从 TangramRewardAD 构造参数捕获到的广告 listener，用于补发 onReward(RewardResult) */
     var capturedListener: Any? = null
+
+    /** 广告页当前是否存活（存活期间拦截跳转微信/外部 App） */
+    @Volatile
+    var adActivityActive = false
+
+    /** 是否已安装外部跳转拦截 Hook */
+    var jumpBlockerInstalled = false
 }

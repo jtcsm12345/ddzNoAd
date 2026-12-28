@@ -11,6 +11,7 @@
 - Hook `DDZAdGDTController.onAdClose`，在 `onAdClose` 前补发 `onAdReward(loader, passThroughData)`
 - Hook `ADListenerAdapter.onADEvent`：收到 type=3/4/9 且尚未收到奖励时，同步伪造 `16 → 5 → 8` 事件链
 - `GDTVideoView.i()` 强制返回 `true`
+- 广告页存活期间拦截跳转微信 / 外部 App 的 Intent（防止误触广告 deeplink）
 - 已禁用原模块的版本检查（原检查在版本不匹配时会 Toast 并关闭游戏）
 
 ## 适配
